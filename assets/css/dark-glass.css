@@ -1,0 +1,434 @@
+/* Havox International — Dark Glassmorphism theme
+   Loaded after bissolves-awesome-site.webflow.css.
+   Preserves the original CTA/form card design. */
+
+:root {
+  --font-size--h1: 5rem;
+  --glass-bg: rgba(255, 255, 255, .06);
+  --glass-bg-strong: rgba(255, 255, 255, .09);
+  --glass-border: rgba(255, 255, 255, .16);
+  --glass-highlight: rgba(255, 255, 255, .12);
+  --glass-text: #f3f5f8;
+  --glass-muted: rgba(243, 245, 248, .72);
+  --glass-faint: rgba(243, 245, 248, .48);
+  --glass-indigo: #7c79c7;
+  --glass-slate: #9cc8dc;
+  --glass-blur: blur(22px) saturate(140%);
+}
+
+/* Ambient dark backdrop — gives the frosted glass something to refract */
+html, body {
+  background-color: #06080c;
+}
+body {
+  color: var(--glass-text);
+  background-image:
+    radial-gradient(58rem 42rem at 12% 6%, rgba(75, 72, 134, .34), transparent 62%),
+    radial-gradient(52rem 38rem at 88% 26%, rgba(136, 184, 205, .20), transparent 64%),
+    radial-gradient(46rem 40rem at 32% 76%, rgba(75, 72, 134, .26), transparent 62%),
+    linear-gradient(180deg, #050608 0%, #0d1118 52%, #07090d 100%);
+  background-attachment: fixed;
+}
+
+/* Sections sit transparently over the ambient light */
+.section,
+.section.about,
+.section.faq,
+.section.value,
+.section.intergration,
+.section.casestudy,
+.section.team {
+  background-image: none;
+  background-color: transparent;
+}
+
+/* Hero stays black with a restrained slate/indigo glow */
+.section.hero {
+  color: var(--glass-text);
+  background-color: #000;
+  background-image:
+    radial-gradient(42rem 34rem at 82% 18%, rgba(75, 72, 134, .26), transparent 66%),
+    radial-gradient(36rem 30rem at 14% 78%, rgba(136, 184, 205, .14), transparent 66%);
+}
+.hero-bg,
+.hero-bg-overlay {
+  background: transparent;
+  background-image: none;
+}
+.hero-heading {
+  background-image: linear-gradient(90deg, #ffffff, #e9eff4 55%, #b9d2df);
+}
+.subheading-text.hero { color: var(--glass-muted); }
+
+/* Fixed glass navbar */
+.navbar-bg-blur {
+  background-color: rgba(7, 9, 13, .72);
+  -webkit-backdrop-filter: blur(24px) saturate(140%);
+  backdrop-filter: blur(24px) saturate(140%);
+}
+.nav-link { color: var(--glass-text); }
+.nav-link:hover { background-color: rgba(255, 255, 255, .1); }
+
+/* Shared typography on dark glass */
+.heading-style-h2,
+.about-text,
+.subheading-text,
+.eye-brow-text,
+.value-card-title,
+.capabilities-card-title,
+.process-item-title,
+.faq-item-question,
+.changelog-version-name,
+.changelog-item-title {
+  color: var(--glass-text);
+}
+.subheading-text,
+.value-card-desc,
+.capabilities-card-subtitle,
+.capabilities-card-content,
+.capabilities-card-content-text,
+.process-item-desc,
+.faq-item-answer,
+.faq-item-answer-text,
+.intergration-bottom-text,
+.faqs-cta-text,
+.changelog-description,
+.changelog-list-item,
+.testimonial-default-info,
+.license-item-content,
+.about-text,
+.rich-text-block p {
+  color: var(--glass-muted);
+}
+.preloader .gsap_split_letter { color: #fff; }
+.eye-brow-number { color: var(--glass-faint); }
+.eye-brow-dot { background-color: var(--glass-slate); }
+
+/* Frosted glass surfaces */
+.value-card,
+.capabilities-card,
+.process-item,
+.process-item.active,
+.casestudy-card,
+.faq-item,
+.havox-glass,
+.changelog-version,
+.styleguide-item {
+  background-color: var(--glass-bg);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border) !important;
+  box-shadow: 0 22px 50px rgba(0, 0, 0, .3), inset 0 1px 0 var(--glass-highlight);
+}
+.value-card:hover,
+.capabilities-card:hover,
+.process-item:hover,
+.faq-item:hover {
+  background-color: var(--glass-bg-strong);
+  border-color: rgba(156, 200, 220, .36) !important;
+}
+.value-card-top {
+  background-color: rgba(255, 255, 255, .05);
+  background-image: linear-gradient(150deg, rgba(136, 184, 205, .22), rgba(11, 12, 14, .88)), url('../images/Dots-Pattern.svg');
+}
+.value-card-bottom { text-align: left; }
+
+/* Process step accents */
+.process-item-number,
+.process-item-number.active,
+.faq-item-number {
+  background-color: rgba(255, 255, 255, .1) !important;
+  border: 1px solid var(--glass-border);
+  color: var(--glass-text) !important;
+}
+.process-item-icon-frame {
+  background-color: rgba(255, 255, 255, .06);
+  border-color: var(--glass-border);
+  color: var(--glass-slate);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+}
+.process-dot {
+  background-color: rgba(255, 255, 255, .12);
+  border: 1px solid var(--glass-border);
+}
+.process-dot-inner { background-color: rgba(255, 255, 255, .22); }
+.process-dot-dot { background-color: var(--glass-slate); }
+.faq-item-icon { background-color: rgba(255, 255, 255, .1); color: var(--glass-text); border-color: var(--glass-border); }
+.faq-icon-bg-gradient,
+.faq-item-bg-gradient { opacity: .35; }
+
+/* Buttons: glassy primary surfaces (WhatsApp and nav button variants kept untouched) */
+.button-inner:not([class*="w-variant-"]) {
+  background-color: rgba(255, 255, 255, .1);
+  border: 1px solid rgba(255, 255, 255, .24);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .18);
+}
+.button-inner:not([class*="w-variant-"]):hover {
+  background-color: rgba(255, 255, 255, .18);
+}
+.button-icon { background-color: rgba(255, 255, 255, .16); color: var(--glass-text); }
+.icon-button { color: var(--glass-text); }
+.button-text { text-shadow: 0 -2em 0 var(--glass-text); }
+
+/* Footer: dark glass base, original CTA/form card preserved */
+.footer {
+  background-color: rgba(6, 8, 12, .72);
+  -webkit-backdrop-filter: blur(28px);
+  backdrop-filter: blur(28px);
+  border-top: 1px solid var(--glass-border);
+  color: var(--glass-text);
+}
+.footer-bottom,
+.footer-link,
+.footer-social-link,
+.footer-text { color: var(--glass-text); }
+
+/* Rebuilt content surfaces */
+.eye-brow-number:empty { display: none; }
+.eye-brow-text,
+.capabilities-card-title,
+.value-card-title,
+.process-item-title,
+.audience-title,
+.ig-story-title,
+.glass-cta-title,
+.glass-fact-num,
+.process-step-num,
+.capabilities-card-number,
+.page-hero h1,
+.error-card h1 {
+  color: var(--glass-text);
+}
+.glass-fact-text,
+.audience-desc,
+.ig-story-text,
+.glass-cta-desc,
+.glass-prose p,
+.glass-prose li {
+  color: var(--glass-muted);
+}
+.glass-fact-num,
+.capabilities-card-number,
+.process-step-num { color: var(--glass-slate); }
+.text-link { color: var(--glass-slate); text-decoration: underline; text-underline-offset: .18em; }
+.text-link:hover { color: var(--glass-text); }
+
+.about-layout,
+.value-layout,
+.capabilities-layout,
+.process-layout,
+.casestudy-layout,
+.integration-layout,
+.faq-layout {
+  padding-top: var(--_spacing---medium);
+  padding-bottom: var(--_spacing---medium);
+  display: flex;
+  flex-flow: column;
+  gap: var(--_spacing---small);
+}
+
+.about-top { max-width: 60rem; display: flex; flex-flow: column; gap: 2rem; }
+.about-text { font-size: 1.5rem; line-height: 1.4; max-width: 60rem; }
+
+.glass-fact-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+.glass-fact,
+.glass-cta-strip,
+.audience-card,
+.ig-story-card,
+.glass-prose,
+.error-card {
+  background-color: var(--glass-bg);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 22px 50px rgba(0, 0, 0, .3), inset 0 1px 0 var(--glass-highlight);
+}
+.glass-fact {
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-flow: column;
+  gap: .75rem;
+  transition: background-color .2s, border-color .2s;
+}
+.glass-fact:hover,
+.audience-card:hover,
+.ig-story-card:hover {
+  background-color: var(--glass-bg-strong);
+  border-color: rgba(156, 200, 220, .36);
+}
+.glass-fact-num,
+.capabilities-card-number,
+.process-step-num {
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: -.03em;
+}
+.glass-fact-text { font-size: 1rem; line-height: 1.4; }
+
+.value-bottom { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+.value-card-top {
+  min-height: 6rem;
+  border-radius: 1.25rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 1.25rem;
+}
+.value-card-bottom { padding: 1.25rem .5rem .5rem; gap: .75rem; display: flex; flex-flow: column; }
+.value-card-title { font-size: 1.25rem; line-height: 1.25; }
+.value-card-desc { font-size: .9375rem; line-height: 1.5; }
+
+.capabilities-bottom { display: flex; flex-flow: column; gap: 2rem; }
+.capabilities-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.capabilities-card { border-radius: 2rem; }
+.capabilities-card-subtitle { display: flex; flex-flow: column; gap: .75rem; margin: 0; }
+.capabilities-card-content { gap: 1.5rem; }
+.capabilities-card-content-list { display: flex; flex-flow: column; gap: .75rem; }
+.capabilities-card-content-item { display: flex; align-items: flex-start; gap: .75rem; }
+.capabilities-check-icon { width: 1.25rem; height: 1.25rem; flex: none; color: var(--glass-slate); margin-top: .15rem; }
+.capabilities-check-icon svg { width: 100%; height: 100%; display: block; }
+
+.glass-cta-strip {
+  border-radius: 2rem;
+  padding: 2rem 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.glass-cta-title { font-size: 1.5rem; font-weight: 500; }
+.glass-cta-desc { margin: .5rem 0 0; max-width: 40rem; }
+
+.process-steps { display: flex; flex-flow: column; gap: 1.25rem; }
+.process-item {
+  grid-template-columns: none;
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  border-radius: 1.75rem;
+  padding: 2rem 2.5rem;
+}
+.process-item:nth-child(even) { flex-direction: row-reverse; text-align: right; }
+.process-step-num {
+  width: 3.25rem;
+  height: 3.25rem;
+  flex: none;
+  border-radius: 1rem;
+  background-color: rgba(255, 255, 255, .08);
+  border: 1px solid var(--glass-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.process-item-content { max-width: 44rem; gap: .5rem; }
+.process-item-title { font-size: 1.5rem; font-weight: 500; }
+.process-item-desc { font-size: 1rem; line-height: 1.5; }
+
+.ig-story-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.ig-story-card {
+  border-radius: 2rem;
+  overflow: hidden;
+  display: flex;
+  flex-flow: column;
+  color: inherit;
+  text-decoration: none;
+  transition: background-color .2s, border-color .2s;
+}
+.ig-story-media { aspect-ratio: 16 / 10; overflow: hidden; background-color: #0b0e14; }
+.ig-story-image { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ig-story-body { padding: 1.75rem; display: flex; flex-flow: column; gap: .5rem; }
+.ig-story-tag { font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--glass-slate); }
+.ig-story-title { font-size: 1.375rem; font-weight: 500; }
+.ig-story-text { font-size: .9375rem; line-height: 1.55; }
+.ig-story-link {
+  margin-top: .5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  color: var(--glass-slate);
+  font-size: .875rem;
+}
+.ig-story-link .icon-button { width: 1rem; height: 1rem; display: inline-flex; align-items: center; }
+.ig-story-link .icon-button svg { width: 100%; height: 100%; }
+
+.audience-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+.audience-card { border-radius: 1.75rem; padding: 1.75rem; display: flex; flex-flow: column; gap: .75rem; }
+.audience-title { font-size: 1.25rem; font-weight: 500; }
+.audience-desc { font-size: .9375rem; line-height: 1.5; }
+
+.faq-list { display: flex; flex-flow: column; gap: 1rem; }
+.faq-item { border-radius: 1.5rem; padding: 0; }
+.faq-item-top {
+  list-style: none;
+  cursor: pointer;
+  padding: 1.25rem 1.5rem;
+  gap: 1.25rem;
+  align-items: center;
+}
+.faq-item-top::-webkit-details-marker { display: none; }
+.faq-item-number { width: 2.25rem; height: 2.25rem; flex: none; border-radius: .75rem; display: flex; align-items: center; justify-content: center; font-size: .875rem; color: var(--glass-text) !important; }
+.faq-item-question { font-size: 1.125rem; font-weight: 500; text-align: left; }
+.faq-item-icon { width: 2.25rem; height: 2.25rem; flex: none; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.25rem; }
+.faq-item[open] .faq-item-icon { transform: rotate(45deg); }
+.faq-item-bottom { padding: 0 1.5rem 1.5rem 4.75rem; }
+.faq-item-answer-text { margin: 0; font-size: .96875rem; line-height: 1.6; }
+
+.page-hero { display: flex; flex-flow: column; gap: 1.5rem; padding-bottom: 2rem; }
+.page-hero h1,
+.error-card h1 {
+  font-size: var(--font-size--h1);
+  line-height: 1.02;
+  letter-spacing: -.05em;
+  font-weight: 500;
+  margin: 0;
+}
+.error-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 2rem; }
+.error-card { max-width: 42rem; border-radius: 2rem; padding: 3rem; display: flex; flex-flow: column; gap: 1.5rem; }
+.error-card .button-wrap { margin-top: .5rem; }
+.glass-prose { border-radius: 2rem; padding: 2.5rem; display: flex; flex-flow: column; gap: 1rem; }
+.glass-prose h2 { color: var(--glass-text); font-size: 1.5rem; margin: 1rem 0 0; }
+.glass-prose h2:first-child { margin-top: 0; }
+.glass-prose p { margin: 0; line-height: 1.6; }
+
+@media (max-width: 991px) {
+  .glass-fact-list, .value-bottom, .audience-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .capabilities-grid, .ig-story-grid { grid-template-columns: 1fr; }
+}
+/* Typography scale overrides (after Webflow media queries) */
+body {
+  --font-size--h1: 5rem;
+  --font-size--h2: 3.75rem;
+}
+h1, .hero-heading, .page-hero h1, .error-card h1 {
+  letter-spacing: -.05em;
+}
+@media (min-width: 992px) {
+  .hero-heading { font-size: 5rem; line-height: 1; }
+  .heading-style-h2 { font-size: 3.75rem; }
+}
+@media (max-width: 991px) {
+  body { --font-size--h1: 3.75rem; --font-size--h2: 3rem; }
+  .hero-heading { font-size: 3.75rem; }
+  .glass-fact-list, .value-bottom, .audience-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .capabilities-grid, .ig-story-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 767px) {
+  body { --font-size--h1: 3.25rem; --font-size--h2: 2.5rem; }
+  .hero-heading { font-size: 3.25rem; }
+  .section.hero {
+    background-image:
+      radial-gradient(28rem 24rem at 80% 12%, rgba(75, 72, 134, .3), transparent 66%);
+  }
+  .glass-fact-list, .value-bottom, .audience-grid { grid-template-columns: 1fr; }
+  .process-item, .process-item:nth-child(even) { flex-direction: column; text-align: left; }
+  .faq-item-bottom { padding-left: 1.5rem; }
+}
