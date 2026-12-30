@@ -699,6 +699,137 @@ a,
         </div>
       </section>
       <section id="service-section" class="section">
+        <style>
+          #service-section .offerings-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.25rem;
+            width: 100%;
+          }
+          #service-section .offering-card {
+            background: rgba(255, 255, 255, 0.78);
+            -webkit-backdrop-filter: blur(22px) saturate(140%);
+            backdrop-filter: blur(22px) saturate(140%);
+            border: 1px solid rgba(26, 26, 26, 0.12);
+            box-shadow: 0 18px 40px rgba(20, 24, 32, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+            border-radius: 1.75rem;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            min-height: 100%;
+            transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+          }
+          #service-section .offering-card:hover {
+            background: rgba(255, 255, 255, 0.95);
+            border-color: rgba(95, 111, 134, 0.36);
+            transform: translateY(-2px);
+          }
+          #service-section .offering-top {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 1rem;
+          }
+          #service-section .offering-index {
+            font-size: 0.8125rem;
+            line-height: 1;
+            letter-spacing: 0.14em;
+            color: #5f6f86;
+            font-weight: 500;
+            padding-top: 0.35rem;
+            flex: none;
+          }
+          #service-section .offering-name {
+            margin: 0;
+            color: #1a1a1a;
+            font-size: 1.75rem;
+            line-height: 1.15;
+            font-weight: 500;
+            letter-spacing: -0.04em;
+            max-width: 14ch;
+          }
+          #service-section .offering-lead {
+            margin: 0;
+            color: rgba(26, 26, 26, 0.72);
+            font-size: 1rem;
+            line-height: 1.6;
+            max-width: 34rem;
+          }
+          #service-section .offering-points {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+            margin-top: auto;
+          }
+          #service-section .offering-point {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            color: rgba(26, 26, 26, 0.82);
+            font-size: 0.9375rem;
+            line-height: 1.55;
+          }
+          #service-section .offering-point-mark {
+            width: 1.1rem;
+            height: 1.1rem;
+            flex: none;
+            margin-top: 0.1rem;
+            color: #5f6f86;
+          }
+          #service-section .offering-point-mark svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+          }
+          #service-section .offerings-cta {
+            margin-top: 1.5rem;
+            background: rgba(255, 255, 255, 0.72);
+            -webkit-backdrop-filter: blur(22px) saturate(140%);
+            backdrop-filter: blur(22px) saturate(140%);
+            border: 1px solid rgba(26, 26, 26, 0.1);
+            box-shadow: 0 14px 34px rgba(20, 24, 32, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+            border-radius: 1.5rem;
+            padding: 1.5rem 1.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+          }
+          #service-section .offerings-cta-copy {
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+          }
+          #service-section .offerings-cta-title {
+            margin: 0;
+            color: #1a1a1a;
+            font-size: 1.25rem;
+            line-height: 1.25;
+            font-weight: 500;
+            letter-spacing: -0.03em;
+          }
+          #service-section .offerings-cta-text {
+            margin: 0;
+            color: rgba(26, 26, 26, 0.72);
+            font-size: 0.9375rem;
+            line-height: 1.55;
+          }
+          #service-section .offerings-cta .button { flex: none; }
+          @media screen and (max-width: 991px) {
+            #service-section .offerings-grid { grid-template-columns: 1fr; }
+            #service-section .offering-name { max-width: none; }
+          }
+          @media screen and (max-width: 767px) {
+            #service-section .offering-card { padding: 1.5rem; }
+            #service-section .offering-name { font-size: 1.5rem; }
+            #service-section .offerings-cta { padding: 1.25rem; align-items: flex-start; }
+          }
+        </style>
         <div class="padding-global">
           <div class="container-base">
             <div class="capabilities-layout">
@@ -713,154 +844,81 @@ a,
                   </div>
                 </div>
                 <div class="heading-wrap">
-                  <h2 class="heading-style-h2">Our Speaking Programs</h2>
+                  <h2 class="heading-style-h2">Four Ways We Work With You</h2>
+                  <p class="subheading-text">Focused communication work for business leaders, corporate teams, speakers, and global professionals.</p>
                 </div>
               </div>
               <div data-w-id="75c3db48-9bdd-29c5-cd0a-57fe74f82c48"
                 style="filter:blur(5px);opacity:0;-webkit-transform:translate3d(0, 2rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"
                 class="capabilities-bottom">
-                <div class="capabilities-grid">
-                  <div id="w-node-_5af00600-6965-ff8b-e344-9f61328dffac-45865407" class="capabilities-card">
-                    <div class="capabilities-card-content">
-                      <p class="capabilities-card-subtitle"><span class="capabilities-card-title">1-on-1 Executive
-                          Coaching</span> Personalized communication coaching tailored to your leadership goals and
-                        industry context.</p>
-                      <div class="capabilities-card-content-list">
-                        <div class="capabilities-card-content-item">
-                          <div class="capabilities-check-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg"
-                              width="100%" height="100%" viewbox="0 0 16 16" fill="none"
-                              preserveaspectratio="xMidYMid meet" aria-hidden="true" role="img">
-                              <path d="M3.33334 8.00008L6.66667 11.3334L13.3333 4.66675" stroke="currentColor"
-                                stroke-linecap="round" stroke-linejoin="round"></path>
-                            </svg></div>
-                          <div class="capabilities-card-content-text">Speech structure</div>
-                        </div>
-                        <div class="capabilities-card-content-item">
-                          <div class="capabilities-check-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg"
-                              width="100%" height="100%" viewbox="0 0 16 16" fill="none"
-                              preserveaspectratio="xMidYMid meet" aria-hidden="true" role="img">
-                              <path d="M3.33334 8.00008L6.66667 11.3334L13.3333 4.66675" stroke="currentColor"
-                                stroke-linecap="round" stroke-linejoin="round"></path>
-                            </svg></div>
-                          <div class="capabilities-card-content-text">Stage presence</div>
-                        </div>
-                        <div class="capabilities-card-content-item">
-                          <div class="capabilities-check-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg"
-                              width="100%" height="100%" viewbox="0 0 16 16" fill="none"
-                              preserveaspectratio="xMidYMid meet" aria-hidden="true" role="img">
-                              <path d="M3.33334 8.00008L6.66667 11.3334L13.3333 4.66675" stroke="currentColor"
-                                stroke-linecap="round" stroke-linejoin="round"></path>
-                            </svg></div>
-                          <div class="capabilities-card-content-text">Persuasion techniques</div>
-                        </div>
-                      </div>
+                <div class="offerings-grid">
+                  <article class="offering-card">
+                    <div class="offering-top">
+                      <h3 class="offering-name">1-1 Personal Coaching for Business Leaders</h3>
+                      <div class="offering-index" aria-hidden="true">01</div>
                     </div>
-
-                  </div>
-                  <div id="w-node-_90a95350-6843-ac91-db7a-c7c70d5a067b-45865407" class="capabilities-card">
-                    <div class="capabilities-card-content">
-                      <p class="capabilities-card-subtitle"><span class="capabilities-card-title">Corporate Training
-                          Workshops</span> Transform your team's communication culture with immersive on-site and
-                        virtual workshops.</p>
+                    <p class="offering-lead">Individual coaching built around your leadership goals and the rooms where your voice matters most.</p>
+                    <ul class="offering-points">
+                      <li class="offering-point"><span class="offering-point-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none"><path d="M3.33334 8.00008L6.66667 11.3334L13.3333 4.66675" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Message clarity, executive presence, and vocal delivery</span></li>
+                      <li class="offering-point"><span class="offering-point-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none"><path d="M3.33334 8.00008L6.66667 11.3334L13.3333 4.66675" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Focused preparation for high-stakes conversations</span></li>
+                      <li class="offering-point"><span class="offering-point-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none"><path d="M3.33334 8.00008L6.66667 11.3334L13.3333 4.66675" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Practical coaching you can carry into real leadership moments</span></li>
+                    </ul>
+                  </article>
+                  <article class="offering-card">
+                    <div class="offering-top">
+                      <h3 class="offering-name">Corporate Profiling</h3>
+                      <div class="offering-index" aria-hidden="true">02</div>
                     </div>
-                  </div>
-                  <div id="w-node-_30d45e7b-06bd-a6b7-eb44-bb85d089b6d8-45865407" class="capabilities-card">
-                    <div class="capabilities-card-content">
-                      <p class="capabilities-card-subtitle"><span class="capabilities-card-title">Keynote &amp; Speech
-                          Writing</span> Craft and deliver powerful keynotes that captivate audiences and elevate your
-                        brand.</p>
+                    <p class="offering-lead">Communication profiling that gives organizations a clearer view of how their people lead, present, and represent the brand.</p>
+                    <ul class="offering-points">
+                      <li class="offering-point"><span class="offering-point-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none"><path d="M3.33334 8.00008L6.66667 11.3334L13.3333 4.66675" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Communication profiling for leaders and teams</span></li>
+                      <li class="offering-point"><span class="offering-point-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none"><path d="M3.33334 8.00008L6.66667 11.3334L13.3333 4.66675" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Insight to support employee training and development</span></li>
+                      <li class="offering-point"><span class="offering-point-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none"><path d="M3.33334 8.00008L6.66667 11.3334L13.3333 4.66675" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Personal branding aligned with your market</span></li>
+                    </ul>
+                  </article>
+                  <article class="offering-card">
+                    <div class="offering-top">
+                      <h3 class="offering-name">Public Speaking and Presentation</h3>
+                      <div class="offering-index" aria-hidden="true">03</div>
                     </div>
-                  </div>
-                  <div id="w-node-_02964711-9122-23a2-7065-78b7d5b7c103-45865407" class="capabilities-card">
-                    <div class="capabilities-card-content">
-                      <p class="capabilities-card-subtitle"><span class="capabilities-card-title">Youth &amp; Student
-                          Leadership</span> Empowering the next generation with public speaking confidence and
-                        leadership communication skills.</p>
+                    <p class="offering-lead">Preparation for the moments when your message needs to land with confidence, structure, and presence.</p>
+                    <ul class="offering-points">
+                      <li class="offering-point"><span class="offering-point-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none"><path d="M3.33334 8.00008L6.66667 11.3334L13.3333 4.66675" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Talk structure that keeps your message clear</span></li>
+                      <li class="offering-point"><span class="offering-point-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none"><path d="M3.33334 8.00008L6.66667 11.3334L13.3333 4.66675" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Stage presence, storytelling, and audience connection</span></li>
+                      <li class="offering-point"><span class="offering-point-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none"><path d="M3.33334 8.00008L6.66667 11.3334L13.3333 4.66675" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Rehearsal and refinement for high-stakes rooms</span></li>
+                    </ul>
+                  </article>
+                  <article class="offering-card">
+                    <div class="offering-top">
+                      <h3 class="offering-name">Executive English</h3>
+                      <div class="offering-index" aria-hidden="true">04</div>
                     </div>
-                  </div>
-                  <div id="w-node-cfea2cc3-188c-362a-87aa-5bc5360b080d-45865407" class="capabilities-card">
-                    <div class="capabilities-card-content">
-                      <p class="capabilities-card-subtitle"><span class="capabilities-card-title">Arabic Oratory
-                          Mastery</span> Specialized bilingual training in classical and modern Arabic public speaking
-                        and rhetoric.</p>
-                    </div>
-                  </div>
+                    <p class="offering-lead">Professional English coaching for leaders and professionals working across international business settings.</p>
+                    <ul class="offering-points">
+                      <li class="offering-point"><span class="offering-point-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none"><path d="M3.33334 8.00008L6.66667 11.3334L13.3333 4.66675" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Professional English for meetings and presentations</span></li>
+                      <li class="offering-point"><span class="offering-point-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none"><path d="M3.33334 8.00008L6.66667 11.3334L13.3333 4.66675" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Precise, confident executive-level expression</span></li>
+                      <li class="offering-point"><span class="offering-point-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none"><path d="M3.33334 8.00008L6.66667 11.3334L13.3333 4.66675" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Clarity that travels across cultures and contexts</span></li>
+                    </ul>
+                  </article>
                 </div>
-                <div class="capabilities-grid">
-                  <div id="w-node-_0a57ae18-ba1a-8704-4867-323a0366d6bf-45865407" class="modal-cta capabilities">
-                    <div class="modal-cta-top left">
-                      <div class="modal-cta-icon-wrap">
-                        <div class="modal-cta-icon-frame">
-                          <div class="modal-cta-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%"
-                              height="100%" viewbox="0 0 32 32" fill="none" preserveaspectratio="xMidYMid meet"
-                              aria-hidden="true" role="img">
-                              <path
-                                d="M20.7415 19.3969L20.1343 20.0363C20.1343 20.0363 18.6908 21.556 14.7508 17.4079C10.8108 13.2598 12.2543 11.7401 12.2543 11.7401L12.6367 11.3375C13.5788 10.3457 13.6676 8.75329 12.8457 7.5908L11.1643 5.21282C10.147 3.774 8.18128 3.58393 7.01527 4.81152L4.92247 7.01485C4.34431 7.62354 3.95687 8.4126 4.00385 9.28792C4.12405 11.5273 5.08095 16.3454 10.4205 21.9669C16.0829 27.9283 21.3958 28.1652 23.5684 27.9508C24.2556 27.883 24.8532 27.5124 25.3348 27.0053L27.2289 25.0112C28.5074 23.6652 28.1469 21.3576 26.5111 20.416L23.9638 18.9498C22.8897 18.3315 21.581 18.5131 20.7415 19.3969Z"
-                                fill="currentColor"></path>
-                              <path
-                                d="M17.6793 2.50677C17.7676 1.96158 18.283 1.59175 18.8282 1.68001C18.8619 1.68647 18.9705 1.70677 19.0274 1.71944C19.1411 1.74477 19.2998 1.78378 19.4977 1.84142C19.8934 1.95668 20.4462 2.14655 21.1097 2.45073C22.4381 3.05973 24.2058 4.12508 26.0402 5.95948C27.8746 7.79387 28.94 9.56163 29.549 10.89C29.8532 11.5535 30.043 12.1063 30.1583 12.502C30.2159 12.6999 30.2549 12.8586 30.2803 12.9723C30.293 13.0292 30.3022 13.0749 30.3087 13.1087L30.3163 13.1503C30.4046 13.6954 30.0381 14.2321 29.493 14.3204C28.9493 14.4084 28.4372 14.0404 28.3468 13.4977C28.344 13.4832 28.3363 13.444 28.3281 13.4071C28.3117 13.3333 28.2832 13.2162 28.2381 13.0613C28.1479 12.7515 27.9912 12.2911 27.7309 11.7235C27.2112 10.5898 26.2765 9.02417 24.626 7.37369C22.9755 5.72321 21.41 4.78855 20.2762 4.26877C19.7087 4.00856 19.2482 3.85185 18.9384 3.76162C18.7836 3.71651 18.5889 3.67183 18.515 3.65539C17.9724 3.56496 17.5913 3.0504 17.6793 2.50677Z"
-                                fill="currentColor"></path>
-                              <path fill-rule="evenodd" clip-rule="evenodd"
-                                d="M17.981 7.10605C18.1327 6.57502 18.6862 6.26753 19.2172 6.41925L18.9425 7.38078C19.2172 6.41925 19.2172 6.41925 19.2172 6.41925L19.2192 6.4198L19.2212 6.42039L19.2256 6.42169L19.236 6.42478L19.2624 6.43299C19.2825 6.43942 19.3076 6.4478 19.3375 6.45842C19.3974 6.47967 19.4765 6.50989 19.5736 6.55149C19.7679 6.63474 20.0333 6.7633 20.3593 6.95625C21.0119 7.34249 21.9028 7.98406 22.9494 9.03069C23.9961 10.0773 24.6376 10.9682 25.0239 11.6209C25.2168 11.9469 25.3454 12.2123 25.4286 12.4065C25.4703 12.5036 25.5005 12.5828 25.5217 12.6426C25.5323 12.6726 25.5407 12.6977 25.5471 12.7178L25.5554 12.7442L25.5584 12.7545L25.5597 12.7589L25.5603 12.761C25.5603 12.761 25.5609 12.7629 24.5994 13.0376L25.5609 12.7629C25.7126 13.2939 25.4051 13.8474 24.8741 13.9992C24.3476 14.1496 23.799 13.8486 23.6418 13.3258L23.6369 13.3115C23.6298 13.2914 23.615 13.252 23.5904 13.1944C23.541 13.0793 23.4516 12.891 23.3027 12.6395C23.0054 12.1372 22.4685 11.3782 21.5352 10.4449C20.602 9.51163 19.843 8.97469 19.3406 8.6774C19.0892 8.52858 18.9009 8.43912 18.7858 8.38978C18.7282 8.36509 18.6887 8.35038 18.6687 8.34327L18.6543 8.33835C18.1316 8.18118 17.8306 7.63258 17.981 7.10605Z"
-                                fill="currentColor"></path>
-                            </svg></div>
-                        </div>
-                      </div>
-                      <div class="modal-cta-content">
-                        <div class="modal-cta-title">Ready to find your voice?</div>
-                        <p class="modal-cta-desc">Book a free 30-minute career consultation. We’ll evaluate your public
-                          speaking goals and design a personalized coaching blueprint to unlock your leadership
-                          potential.</p>
-                      </div>
-                    </div>
-                    <a data-wf--button--variant="contact-button" href="https://wa.me/609061446444"
-                      class="button w-variant-9943b888-52fe-aefa-9593-d1e9001eb671 w-inline-block">
-                      <div class="button-inner w-variant-9943b888-52fe-aefa-9593-d1e9001eb671"
-                        style="display:inline-flex;align-items:center;gap:10px;background:#000;border:1px solid #fff;">
-                        <div class="button-contact-avt w-variant-9943b888-52fe-aefa-9593-d1e9001eb671">
-                          <svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" loading="lazy">
-                            <path
-                              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
-                          </svg>
-                        </div>
-                        <div class="button-text-wrap">
-                          <div class="button-text" style="color:#fff;">Chat on WhatsApp</div>
-                        </div>
-                      </div>
-                      <div class="button-innershadow w-variant-9943b888-52fe-aefa-9593-d1e9001eb671"
-                        style="display:none;"></div>
-                    </a>
-                    <div class="dots-partern"></div>
+                <div class="offerings-cta">
+                  <div class="offerings-cta-copy">
+                    <p class="offerings-cta-title">Not sure which offering fits?</p>
+                    <p class="offerings-cta-text">Start with a conversation. We'll help you choose the right next step.</p>
                   </div>
-                  <div id="w-node-_7c687b4f-83db-89cf-98f3-fc8d4380e7d1-45865407" class="capabilities-card">
-                    <div class="capabilities-card-content">
-                      <p class="capabilities-card-subtitle"><span class="capabilities-card-title larger">Havox Female
-                          Academy</span> An exclusive all-female, mentor-led safe-space program designed to empower
-                        women with public speaking confidence and leadership communication skills.</p>
-                    </div>
-                    <div class="capabilities-data-grid">
-                      <div class="capabilities-data">
-                        <div class="capabilities-data-icon-wrap"><img src="assets/images/Cap-Data-1.svg" loading="lazy"
-                            alt="Women-Only Safe Space" class="capabilities-data-icon"></div>
-                        <div class="capabilities-data-title">Women-Only Safe Space</div>
+                  <a data-wf--button--variant="contact-button" href="https://wa.me/609061446444" target="_blank" rel="noopener" class="button w-variant-9943b888-52fe-aefa-9593-d1e9001eb671 w-inline-block">
+                    <div class="button-inner w-variant-9943b888-52fe-aefa-9593-d1e9001eb671" style="display:inline-flex;align-items:center;gap:10px;background:#25D366;">
+                      <div class="button-contact-avt w-variant-9943b888-52fe-aefa-9593-d1e9001eb671">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
                       </div>
-                      <div class="capabilities-data">
-                        <div class="capabilities-data-icon-wrap"><img src="assets/images/Cap-Data-2.svg" loading="lazy"
-                            alt="Female Mentors Only" class="capabilities-data-icon"></div>
-                        <div class="capabilities-data-title">Female Mentors Only</div>
-                      </div>
-                      <div class="capabilities-data">
-                        <div class="capabilities-data-icon-wrap"><img src="assets/images/Cap-Data-3.svg" loading="lazy"
-                            alt="Cultural Sensitivity" class="capabilities-data-icon"></div>
-                        <div class="capabilities-data-title">Cultural Sensitivity</div>
-                      </div>
-                      <div class="capabilities-data">
-                        <div class="capabilities-data-icon-wrap"><img src="assets/images/Cap-Data-4.svg" loading="lazy"
-                            alt="Confidence Building" class="capabilities-data-icon"></div>
-                        <div class="capabilities-data-title">Confidence Building</div>
+                      <div class="button-text-wrap">
+                        <div class="button-text">Chat on WhatsApp</div>
                       </div>
                     </div>
-                  </div>
+                    <div class="button-innershadow w-variant-9943b888-52fe-aefa-9593-d1e9001eb671"></div>
+                  </a>
                 </div>
               </div>
             </div>
