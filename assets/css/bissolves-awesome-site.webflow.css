@@ -242,7 +242,7 @@ blockquote {
 
 .section.hero {
   background-color: var(--_color---grey--08);
-  background-image: linear-gradient(180deg, var(--_color---grey--06), var(--_color---grey--08));
+  background-image: linear-gradient(180deg, var(--_color---grey--06), var(--_color---grey--08), #ffff);
   color: var(--_color---grey--01);
   flex-flow: column;
   display: flex;
