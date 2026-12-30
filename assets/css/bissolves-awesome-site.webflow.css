@@ -3495,11 +3495,11 @@ blockquote {
 }
 
 .preload-logo-wrap {
-  grid-column-gap: .25em;
-  grid-row-gap: .25em;
+  grid-column-gap: .75em;
+  grid-row-gap: .75em;
   font-size: var(--font-size--title-xl);
   letter-spacing: -.05em;
-  justify-content: flex-start;
+  justify-content: center;
   align-items: center;
   font-weight: 500;
   line-height: 1;
@@ -3509,6 +3509,32 @@ blockquote {
 
 .preload-logo {
   width: 2em;
+  height: 2em;
+  object-fit: contain;
+  flex: none;
+}
+
+.preload-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .15em;
+}
+
+.preload-brand {
+  font-size: 1em;
+  font-weight: 600;
+  letter-spacing: -.04em;
+  line-height: 1;
+  color: var(--_color---white--01);
+}
+
+.preload-subbrand {
+  font-size: .42em;
+  font-weight: 400;
+  letter-spacing: .18em;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, .72);
 }
 
 .rich-text-block ol {
@@ -4617,5 +4643,32 @@ blockquote {
 
   .preload-text {
     white-space: nowrap;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .preload-logo-wrap {
+    flex-direction: column;
+    grid-row-gap: 1.25rem;
+    text-align: center;
+  }
+
+  .preload-logo {
+    width: 5.5rem;
+    height: 5.5rem;
+  }
+
+  .preload-text {
+    align-items: center;
+    gap: .35rem;
+  }
+
+  .preload-brand {
+    font-size: 2.6rem;
+  }
+
+  .preload-subbrand {
+    font-size: .95rem;
+    letter-spacing: .24em;
   }
 }
