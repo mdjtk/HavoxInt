@@ -1,5 +1,13 @@
 /* Havox International — editorial site stylesheet (brochure-based) */
 
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("../fonts/InstrumentSerif-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --hv-ink: #0a0a0a;
   --hv-graphite: #4b4b4b;
@@ -9,6 +17,7 @@
   --hv-mist: #cdcdcd;
   --hv-fog: #f2f2f2;
   --hv-max: 76rem;
+  --hv-display: "Instrument Serif", Georgia, "Times New Roman", serif;
 }
 
 html {
@@ -246,12 +255,14 @@ textarea:focus-visible {
 .hv-hero .hero-heading,
 .hv-hero-title {
   color: #000;
-  font-size: clamp(3.25rem, 8.2vw, 7.5rem);
-  font-weight: 500;
-  line-height: 0.98;
-  letter-spacing: -0.055em;
+  font-family: var(--hv-display);
+  font-size: clamp(3.75rem, 8.8vw, 8rem);
+  font-weight: 400;
+  line-height: 0.94;
+  letter-spacing: -0.035em;
   margin: 0;
-  max-width: 13ch;
+  max-width: 10ch;
+  text-wrap: balance;
 }
 
 .hv-hero-sub {
@@ -274,9 +285,10 @@ textarea:focus-visible {
   margin: clamp(3.5rem, 7vw, 6rem) 0 0;
   padding-top: 1.25rem;
   border-top: 1px solid rgba(10, 10, 10, 0.16);
-  font-size: 0.9375rem;
+  font-size: 0.8125rem;
   color: var(--hv-muted);
-  letter-spacing: -0.01em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 /* Shared editorial section structure */
@@ -303,12 +315,14 @@ textarea:focus-visible {
 }
 
 .hv-display {
-  font-size: clamp(2.25rem, 4.6vw, 4.125rem);
-  font-weight: 500;
-  line-height: 1.06;
-  letter-spacing: -0.048em;
+  font-family: var(--hv-display);
+  font-size: clamp(2.5rem, 4.8vw, 4.5rem);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -0.03em;
   margin: 0;
   max-width: 18ch;
+  text-wrap: balance;
 }
 
 .hv-lead {
@@ -465,7 +479,7 @@ textarea:focus-visible {
 
 .hv-fee-row {
   display: grid;
-  grid-template-columns: minmax(12rem, 1fr) auto;
+  grid-template-columns: minmax(12rem, 1fr) minmax(14rem, auto);
   column-gap: 2rem;
   row-gap: 0.5rem;
   padding-block: clamp(1.75rem, 3vw, 2.25rem);
@@ -480,10 +494,12 @@ textarea:focus-visible {
 }
 
 .hv-fee-prices {
-  display: flex;
+  display: grid;
+  grid-template-columns: 7.5rem 7.5rem;
   align-items: baseline;
-  gap: 1.25rem;
-  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  justify-items: end;
+  font-variant-numeric: tabular-nums;
 }
 
 .hv-fee-prices strong {
@@ -743,7 +759,9 @@ textarea:focus-visible {
   }
 
   .hv-fee-prices {
-    gap: 0.75rem 1.25rem;
+    grid-template-columns: auto auto;
+    justify-items: start;
+    gap: 0.25rem 1rem;
   }
 
   .hv-hero-actions .hv-btn {
